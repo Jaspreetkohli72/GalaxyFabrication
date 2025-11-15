@@ -17,10 +17,16 @@
 
 [data-bs-theme="dark"] {
     --bs-body-bg: var(--background-dark);
-    --bs-body-color: var(--text-dark);
-    --bs-primary: var(--primary-color);
+    /* Dark hero for strong contrast */
+    background: linear-gradient(135deg, rgba(16,25,34,0.95) 0%, rgba(16,25,34,0.85) 100%);
+    color: #ffffff;
     --bs-card-bg: var(--card-dark);
     --bs-tertiary-bg: var(--card-dark);
+}
+.hero h1,
+.hero h2,
+.hero .lead {
+    color: #ffffff !important;
 }
 
 .font-display {
@@ -28,6 +34,30 @@
 }
 
 .material-symbols-outlined {
+/* Ensure section headings and body text are readable on light backgrounds */
+section h1,
+section h2,
+section h3,
+section p,
+.container h1,
+.container h2,
+.container p,
+.display-5,
+.display-3 {
+    color: var(--text-dark) !important;
+}
+
+/* Ensure muted text is still readable */
+.text-muted,
+.text-secondary {
+    color: #6c757d !important;
+}
+
+/* Navbar CTA should not expand full width */
+.navbar .btn {
+    width: auto !important;
+    white-space: nowrap;
+}
   font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
   color: var(--primary-color);
 }
