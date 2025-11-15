@@ -1,0 +1,59 @@
+:root {
+    --primary-color: #D0BB95;
+    --background-light: #f7f7f6;
+    --background-dark: #1d1a15;
+    --text-light: #2C3E50;
+    --text-dark: #F5F5F5;
+    --card-light: #FFFFFF;
+    --card-dark: #34495E;
+}
+
+[data-bs-theme="light"] {
+    --bs-body-bg: var(--background-light);
+    --bs-body-color: var(--text-light);
+    --bs-primary: var(--primary-color);
+    --bs-card-bg: var(--card-light);
+}
+
+[data-bs-theme="dark"] {
+    --bs-body-bg: var(--background-dark);
+    --bs-body-color: var(--text-dark);
+    --bs-primary: var(--primary-color);
+    --bs-card-bg: var(--card-dark);
+    --bs-tertiary-bg: var(--card-dark);
+}
+
+.font-display {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  color: var(--primary-color);
+}
+
+/* Custom styles for primary button to ensure correct color */
+.btn-primary {
+    --bs-btn-bg: var(--primary-color);
+    --bs-btn-border-color: var(--primary-color);
+    --bs-btn-hover-bg: #b89f7e; /* A slightly darker shade for hover */
+    --bs-btn-hover-border-color: #b89f7e;
+    --bs-btn-active-bg: #a08a6b; /* Even darker for active state */
+    --bs-btn-active-border-color: #a08a6b;
+    --bs-btn-disabled-bg: var(--primary-color);
+    --bs-btn-disabled-border-color: var(--primary-color);
+}
+
+.nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.hero-aspect-ratio {
+    position: relative;
+    width: 100%;
+    padding-top: 44.33%; /* 172 / 388 * 100 */
+}
