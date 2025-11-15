@@ -16,7 +16,46 @@
 </head>
 
 <body class="font-display">
-    <div id="header-placeholder"></div>
+    <header class="navbar navbar-expand-md navbar-light bg-light-subtle sticky-top border-bottom">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <div style="width: 1.5rem; height: 1.5rem; color: var(--primary-color);">
+                    <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_6_330)">
+                            <path clip-rule="evenodd"
+                                d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z"
+                                fill="currentColor" fill-rule="evenodd"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0_6_330">
+                                <rect fill="white" height="48" width="48"></rect>
+                            </clippath>
+                        </defs>
+                    </svg>
+                </div>
+                <h2 class="h5 mb-0 fw-bold">Galaxy</h2>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <button class="btn btn-primary ms-md-3" onclick="location.href='contact.html'">
+                    <span class="truncate">Get a Quote</span>
+                </button>
+                <button class="btn btn-link text-decoration-none" id="theme-switcher">
+                    <span class="material-symbols-outlined">dark_mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
 
     <main class="container-fluid px-4 md:px-10">
         <!-- HeroSection -->
@@ -31,7 +70,7 @@
                             <h2 class="text-light fs-5">Your trusted partner in industrial metal fabrication and heavy
                                 structural solutions.</h2>
                         </div>
-                        <button class="btn btn-primary btn-lg w-auto">
+                        <button class="btn btn-primary btn-lg w-auto" onclick="location.href='services.html'">
                             <span class="truncate">Explore Our Services</span>
                         </button>
                     </div>
@@ -138,7 +177,63 @@
         </div>
     </main>
 
-    <div id="footer-placeholder"></div>
+    <footer class="bg-body-tertiary mt-auto">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center gap-3">
+                        <div style="width: 1.5rem; height: 1.5rem; color: var(--primary-color);">
+                            <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <g clip-path="url(#clip0_footer_330)">
+                                    <path clip-rule="evenodd"
+                                        d="M24 0.757355L47.2426 24L24 47.2426L0.757355 24L24 0.757355ZM21 35.7574V12.2426L9.24264 24L21 35.7574Z"
+                                        fill="currentColor" fill-rule="evenodd"></path>
+                                </g>
+                                <defs>
+                                    <clippath id="clip0_footer_330">
+                                        <rect fill="white" height="48" width="48"></rect>
+                                    </clippath>
+                                </defs>
+                            </svg>
+                        </div>
+                        <h2 class="h5 fw-bold">Galaxy Fabrication</h2>
+                    </div>
+                    <p class="mt-2 text-muted">Forging the future with precision, strength, and reliability in every
+                        structure we build.</p>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-muted text-decoration-none" href="services.html">Services</a></li>
+                        <li><a class="text-muted text-decoration-none" href="gallery.html">Projects</a></li>
+                        <li><a class="text-muted text-decoration-none" href="about.html">About Us</a></li>
+                        <li><a class="text-muted text-decoration-none" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="fw-bold">Contact Us</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li class="d-flex align-items-start gap-2"><span
+                                class="material-symbols-outlined">location_on</span>Govardhan Chowk, Near Old Rajendra
+                            Nagar, Raipur, Chhattisgarh 492001</li>
+                        <li class="d-flex align-items-center gap-2"><span
+                                class="material-symbols-outlined">email</span><a class="text-muted text-decoration-none"
+                                href="mailto:galaxyfabricationexpert@gmail.com">galaxyfabricationexpert@gmail.com</a>
+                        </li>
+                        <li class="d-flex align-items-center gap-2"><span
+                                class="material-symbols-outlined">call</span><a class="text-muted text-decoration-none"
+                                href="tel:+919669627333">+91 96696 27333</a></li>
+                        <li class="d-flex align-items-center gap-2"><span
+                                class="material-symbols-outlined">schedule</span><span class="small text-muted">Open
+                                daily — 9:00 AM to 6:30 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="border-top py-3">
+            <p class="text-center text-muted small">© 2024 Galaxy Fabrication Experts. All Rights Reserved.</p>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
